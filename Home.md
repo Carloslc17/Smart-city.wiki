@@ -10,19 +10,19 @@ Aplicación web full stack (MERN) que transforma los datos urbanos del dataset *
 
 ## 📌 Índice
 
-- [[Objetivo](https://claude.ai/chat/0f21419a-09d2-48ab-b232-dcb277634833#-objetivo)](#-objetivo)
-- [[Alcance: dominios de datos](https://claude.ai/chat/0f21419a-09d2-48ab-b232-dcb277634833#-alcance-dominios-de-datos)](#-alcance-dominios-de-datos)
-- [[Características previstas](https://claude.ai/chat/0f21419a-09d2-48ab-b232-dcb277634833#-caracter%C3%ADsticas-previstas)](#-características-previstas)
-- [[Stack tecnológico](https://claude.ai/chat/0f21419a-09d2-48ab-b232-dcb277634833#-stack-tecnol%C3%B3gico)](#-stack-tecnológico)
-- [[Estructura del repositorio](https://claude.ai/chat/0f21419a-09d2-48ab-b232-dcb277634833#-estructura-del-repositorio)](#-estructura-del-repositorio)
-- [[Requisitos previos](https://claude.ai/chat/0f21419a-09d2-48ab-b232-dcb277634833#-requisitos-previos)](#-requisitos-previos)
-- [[Instalación](https://claude.ai/chat/0f21419a-09d2-48ab-b232-dcb277634833#-instalaci%C3%B3n)](#-instalación)
-- [[Variables de entorno](https://claude.ai/chat/0f21419a-09d2-48ab-b232-dcb277634833#-variables-de-entorno)](#-variables-de-entorno)
-- [[Scripts disponibles](https://claude.ai/chat/0f21419a-09d2-48ab-b232-dcb277634833#-scripts-disponibles)](#-scripts-disponibles)
-- [[Hoja de ruta](https://claude.ai/chat/0f21419a-09d2-48ab-b232-dcb277634833#-hoja-de-ruta)](#-hoja-de-ruta)
-- [[Estructura de la wiki](https://claude.ai/chat/0f21419a-09d2-48ab-b232-dcb277634833#-estructura-de-la-wiki)](#-estructura-de-la-wiki)
-- [[Contribuir](https://claude.ai/chat/0f21419a-09d2-48ab-b232-dcb277634833#-contribuir)](#-contribuir)
-- [[Licencia](https://claude.ai/chat/0f21419a-09d2-48ab-b232-dcb277634833#-licencia)](#-licencia)
+- [Objetivo](#-objetivo)
+- [Alcance: dominios de datos](#-alcance-dominios-de-datos)
+- [Características previstas](#-características-previstas)
+- [Stack tecnológico](#-stack-tecnológico)
+- [Estructura del repositorio](#-estructura-del-repositorio)
+- [Requisitos previos](#-requisitos-previos)
+- [Instalación](#-instalación)
+- [Variables de entorno](#-variables-de-entorno)
+- [Scripts disponibles](#-scripts-disponibles)
+- [Hoja de ruta](#-hoja-de-ruta)
+- [Estructura de la wiki](#-estructura-de-la-wiki)
+- [Contribuir](#-contribuir)
+- [Licencia](#-licencia)
 
 ---
 
@@ -41,7 +41,7 @@ Ofrecer una plataforma centralizada donde ayuntamientos, analistas y ciudadanos 
 | ♻️ Residuos y mobiliario | Contenedores |
 | 👥 Población y territorio | Censo, callejero |
 
-El detalle de cada dataset está en [[Requisitos](https://claude.ai/chat/Requisitos)](Requisitos) (Anexo A).
+El detalle de cada dataset está en [Requisitos](Requisitos) (Anexo A).
 
 ## ✨ Características previstas
 
@@ -77,7 +77,7 @@ smart-city-management/
 └── README.md
 ```
 
-La explicación de las capas está en [[Arquitectura del Sistema](https://claude.ai/chat/Arquitectura-del-Sistema)](Arquitectura-del-Sistema).
+La explicación de las capas está en [Arquitectura del Sistema](Arquitectura-del-Sistema).
 
 ## ✅ Requisitos previos
 
@@ -96,7 +96,7 @@ La explicación de las capas está en [[Arquitectura del Sistema](https://claude
    cd smart-city-management
    ```
 
-2. **Levantar MongoDB en Docker** (configuración de referencia en la sección «Despliegue y entorno local» de [[Arquitectura del Sistema](https://claude.ai/chat/Arquitectura-del-Sistema)](Arquitectura-del-Sistema)).
+2. **Levantar MongoDB en Docker** (configuración de referencia en la sección «Despliegue y entorno local» de [Arquitectura del Sistema](Arquitectura-del-Sistema)).
 
 3. **Instalar dependencias del servidor y configurar el entorno**
 
@@ -178,10 +178,11 @@ Seguimiento detallado en los Issues y Milestones del repositorio.
 
 | Página | Contenido |
 |--------|-----------|
-| [[Home](https://claude.ai/chat/Home)](Home) | Esta página: presentación del proyecto, instalación y mapa de la wiki |
-| [[Requisitos](https://claude.ai/chat/Requisitos)](Requisitos) | Actores, requisitos funcionales y no funcionales, restricciones, descripción del dataset y trazabilidad con los sprints |
-| [[Arquitectura del Sistema](https://claude.ai/chat/Arquitectura-del-Sistema)](Arquitectura-del-Sistema) | Visión general, arquitectura en capas, modelo de datos, importación del dataset, API, despliegue y decisiones de diseño |
-| [[Plan de Gestión de Configuración](https://claude.ai/chat/Plan-de-Gestion-de-Configuracion)](Plan-de-Gestion-de-Configuracion) | Elementos de configuración, ramas, versionado, control de cambios, entornos, gestión del dataset y auditorías |
+| [Home](Home) | Esta página: presentación del proyecto, instalación y mapa de la wiki |
+| [Requisitos](Requisitos) | Actores, requisitos funcionales y no funcionales, restricciones, descripción del dataset y trazabilidad con los sprints |
+| [Arquitectura del Sistema](Arquitectura-del-Sistema) | Visión general, arquitectura en capas, modelo de datos, importación del dataset, API, despliegue y decisiones de diseño |
+| [Plan de Gestión de Configuración](Plan-de-Gestion-de-Configuracion) | Elementos de configuración, ramas, versionado, control de cambios, entornos, gestión del dataset y auditorías |
+
 
 > Páginas previstas más adelante: Guía de desarrollo, Modelo de datos detallado, API (referencia de endpoints), Plan de pruebas y Despliegue.
 
@@ -191,7 +192,7 @@ Seguimiento detallado en los Issues y Milestones del repositorio.
 2. Haz commits con [[Conventional Commits](https://www.conventionalcommits.org/es/)](https://www.conventionalcommits.org/es/): `feat:`, `fix:`, `docs:`, `chore:`…
 3. Sube la rama y abre un Pull Request que referencie el issue (`Closes #n`).
 
-El flujo completo está en el [[Plan de Gestión de Configuración](https://claude.ai/chat/Plan-de-Gestion-de-Configuracion)](Plan-de-Gestion-de-Configuracion).
+El flujo completo está en el [Plan de Gestión de Configuración](Plan-de-Gestion-de-Configuracion).
 
 ## 📄 Licencia
 
