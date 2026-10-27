@@ -2,7 +2,7 @@
 
 > Versión 0.1 · Última actualización: 2026-10-27 · Estado: borrador inicial
 
-[[Home](https://claude.ai/chat/Home)](Home) · **Requisitos** · [[Arquitectura del Sistema](https://claude.ai/chat/Arquitectura-del-Sistema)](Arquitectura-del-Sistema) · [[Plan de Gestión de Configuración](https://claude.ai/chat/Plan-de-Gestion-de-Configuracion)](Plan-de-Gestion-de-Configuracion)
+[Home](Home) · **Requisitos** · [[Arquitectura del Sistema](https://claude.ai/chat/Arquitectura-del-Sistema)](Arquitectura-del-Sistema) · [[Plan de Gestión de Configuración](https://claude.ai/chat/Plan-de-Gestion-de-Configuracion)](Plan-de-Gestion-de-Configuracion)
 
 ---
 
